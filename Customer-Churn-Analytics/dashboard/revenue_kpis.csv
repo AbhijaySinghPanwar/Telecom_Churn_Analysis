@@ -1,0 +1,18 @@
+Section,KPI,Value,Unit,Description,Segment,Category,Customer_Count,Total_Revenue,Avg_Monthly_Charges,Avg_Total_Charges,Avg_CLV,Revenue_Share_Pct
+Summary,Total Revenue,16071540.92,$,Sum of all TotalCharges,,,,,,,,
+Summary,Average Revenue Per User,64.76,$/Month,Mean MonthlyCharges per customer,,,,,,,,
+Summary,Average Monthly Charges,64.76,$/Month,Mean monthly billing amount,,,,,,,,
+Summary,Average Total Charges,2281.92,$,Mean cumulative billing amount,,,,,,,,
+Summary,Average Estimated CLV,2279.58,$,Mean estimated customer lifetime value,,,,,,,,
+Revenue_by_Contract,,,,,Contract,Month-to-month,3875.0,5305861.5,66.4,1369.25,1370.12,33.01
+Revenue_by_Contract,,,,,Contract,One year,1473.0,4468450.97,65.05,3033.57,3029.83,27.8
+Revenue_by_Contract,,,,,Contract,Two year,1695.0,6297228.45,60.77,3715.18,3706.76,39.18
+Revenue_by_Customer_Value,,,,,Customer_Value,High Value,1761.0,10065866.6,93.5,5715.99,5712.3,62.63
+Revenue_by_Customer_Value,,,,,Customer_Value,Low Value,1761.0,270118.4,46.47,153.39,153.98,1.68
+Revenue_by_Customer_Value,,,,,Customer_Value,Medium Value,3521.0,5735555.92,59.53,1628.96,1625.84,35.69
+Revenue_by_Revenue_Segment,,,,,Revenue_Segment,High Revenue,2392.0,9917993.7,97.07,4146.32,4144.85,61.71
+Revenue_by_Revenue_Segment,,,,,Revenue_Segment,Low Revenue,2327.0,1664686.2,27.76,715.38,712.23,10.36
+Revenue_by_Revenue_Segment,,,,,Revenue_Segment,Medium Revenue,2324.0,4488861.03,68.56,1931.52,1929.12,27.93
+Revenue_by_Internet_Service,,,,,InternetService,DSL,2421.0,5128398.22,58.1,2118.3,2115.61,31.91
+Revenue_by_Internet_Service,,,,,InternetService,Fiber optic,3096.0,9923622.95,91.5,3205.3,3205.13,61.75
+Revenue_by_Internet_Service,,,,,InternetService,No,1526.0,1019519.75,21.08,668.1,661.94,6.34

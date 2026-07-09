@@ -1,0 +1,12 @@
+KPI,Value,Unit,Description
+Total Customers,7043.0,Count,Total number of customers in the dataset
+Active Customers,5174.0,Count,Customers who have not churned
+Churned Customers,1869.0,Count,Customers who have churned
+Retention Rate,73.46,%,Percentage of customers who stayed
+Churn Rate,26.54,%,Percentage of customers who left
+Premium Customers,1102.0,Count,"High-value, high-charge customers"
+High Risk Customers,1856.0,Count,Customers classified as High Risk
+Average Tenure,32.37,Months,Mean customer relationship duration
+Average Service Count,4.15,Services,Mean number of active telecom services
+Average Loyalty Score,42.62,Score,Mean composite loyalty score (0–100)
+Average Engagement Score,46.07,Score,Mean service engagement score (0–100)
