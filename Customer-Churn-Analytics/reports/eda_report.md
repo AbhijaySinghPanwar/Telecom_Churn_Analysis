@@ -1,6 +1,6 @@
 # EDA Report – Customer Churn Analytics
 
-*Generated: 2026-07-03 12:41:49*
+*Generated: 2026-07-13 15:50:56*
 
 ## Dataset Information
 
@@ -11,7 +11,7 @@
 | **Total Columns** | 36 |
 | **Original Features** | 21 |
 | **Engineered Features** | 15 |
-| **Pipeline Runtime** | 4.83 seconds |
+| **Pipeline Runtime** | 3.70 seconds |
 | **Charts Generated** | 32 |
 
 ## Statistical Summary (Numerical Features)

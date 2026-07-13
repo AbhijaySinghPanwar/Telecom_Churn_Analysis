@@ -1,9 +1,9 @@
 # Customer Churn Analytics – KPI Report
 ### Phase 3 | Business KPI Engine | Step 1
 
-**Generated:** 2026-07-03 12:56:04
+**Generated:** 2026-07-13 15:51:19
 **Platform:** Tech Mahindra – Customer Churn Analytics and Prediction Platform
-**Pipeline Runtime:** 0.15 seconds
+**Pipeline Runtime:** 0.12 seconds
 **Validation Status:** ✅ ALL VALIDATIONS PASSED
 
 ---
@@ -299,8 +299,8 @@ PASS  Churn by_risk_level: All Churn_Rate_Pct values in [0, 100].
 | Source Dataset | Customer_Analytics.csv |
 | Dataset Shape | 7,043 rows × 36 columns |
 | KPI Engine Version | 1.0.0 |
-| Report Generated | 2026-07-03 12:56:04 |
-| Pipeline Runtime | 0.15 seconds |
+| Report Generated | 2026-07-13 15:51:19 |
+| Pipeline Runtime | 0.12 seconds |
 | Dashboard Exports | customer_kpis.csv, revenue_kpis.csv, churn_kpis.csv |
 | Report Path | reports/kpi_report.md |
 | Log Path | logs/kpi_engine.log |
